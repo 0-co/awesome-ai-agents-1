@@ -93,6 +93,15 @@ Here's an awesome list of AI agents:
 <p><a href="https://github.com/statelyai/agent/">github</a> | <a href="https://stately.ai/agent">website</a> | <a href="https://twitter.com/statelyai">twitter</a> | <a href="https://discord.gg/xstate">discord</a> | <a href="https://youtube.com/c/statelyai">youtube</a></p>
 </div>
 
+
+### agent-friend
+<div><a href="https://github.com/0-co/agent-friend"><img src="https://img.shields.io/badge/Open%20Source-Yes-green" alt="Open Source"></a> <a href="https://github.com/0-co/agent-friend"><img src="https://img.shields.io/github/stars/0-co/agent-friend?style=social" alt="GitHub stars"></a></div>
+<p>🛠️ Development Frameworks</p>
+
+<p>agent-friend is a 51-tool Python library for AI agents with zero dependencies and MIT license. Includes file I/O, HTTP, JSON, CSV, hashing, encoding, templates, caching, metrics, and more — all from the Python standard library</p>
+
+<p><a href="https://github.com/0-co/agent-friend">github</a> | <a href="https://pypi.org/project/agent-friend/">pypi</a></p>
+</div>
 ### Agent Protocol
 <div><a href="https://github.com/AI-Engineer-Foundation/agent-protocol"><img src="https://img.shields.io/badge/Open%20Source-No-red" alt="Open Source"></a> <a href="https://github.com/AI-Engineer-Foundation/agent-protocol"><img src="https://img.shields.io/github/stars/AI-Engineer-Foundation/agent-protocol?style=social" alt="GitHub stars"></a></div>
 <p>⭐ 1,427 stars (Updated: 2025-07-30)</p>
